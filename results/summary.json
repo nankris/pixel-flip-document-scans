@@ -1,0 +1,371 @@
+{
+ "arms": {
+  "d1": {
+   "n_pairs": 60,
+   "errors_logged": 0,
+   "item_acc": [
+    0.725,
+    0.6666666666666666,
+    0.7916666666666666
+   ],
+   "pair_acc": [
+    0.45,
+    0.3333333333333333,
+    0.5833333333333334
+   ],
+   "flip_rate": [
+    0.45,
+    0.3333333333333333,
+    0.5833333333333334
+   ],
+   "mean_dP": [
+    0.4217177156940879,
+    0.31746770462026647,
+    0.527314593660624
+   ],
+   "conf_moves_rate": [
+    0.55,
+    0.43333333333333335,
+    0.6666666666666666
+   ],
+   "stuck_and_confident": 17,
+   "share_pred_yes": 0.525,
+   "by_type": {
+    "amount_threshold": {
+     "n": 10,
+     "pair_acc": 0.7,
+     "flip_rate": 0.7,
+     "mean_dP": 0.4962912407697721
+    },
+    "checkbox": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": 0.11175468080338766
+    },
+    "confidential": {
+     "n": 10,
+     "pair_acc": 1.0,
+     "flip_rate": 1.0,
+     "mean_dP": 0.8504851696050053
+    },
+    "due_date": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": -0.02277635339703945
+    },
+    "paid_stamp": {
+     "n": 10,
+     "pair_acc": 1.0,
+     "flip_rate": 1.0,
+     "mean_dP": 0.9257026078520312
+    },
+    "signature": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": 0.1688489485313703
+    }
+   },
+   "by_size": {
+    "18": {
+     "n": 17,
+     "pair_acc": 0.47058823529411764,
+     "flip_rate": 0.47058823529411764,
+     "mean_dP": 0.4082462691385556
+    },
+    "22": {
+     "n": 16,
+     "pair_acc": 0.375,
+     "flip_rate": 0.375,
+     "mean_dP": 0.34857437467544605
+    },
+    "26": {
+     "n": 27,
+     "pair_acc": 0.48148148148148145,
+     "flip_rate": 0.48148148148148145,
+     "mean_dP": 0.473543939684544
+    }
+   }
+  },
+  "d1-omni": {
+   "n_pairs": 60,
+   "errors_logged": 0,
+   "item_acc": [
+    0.49166666666666664,
+    0.4583333333333333,
+    0.5166666666666667
+   ],
+   "pair_acc": [
+    0.016666666666666666,
+    0.0,
+    0.05
+   ],
+   "flip_rate": [
+    0.05,
+    0.0,
+    0.11666666666666667
+   ],
+   "mean_dP": [
+    0.003407404153434891,
+    -0.009584008124609088,
+    0.01753866498551086
+   ],
+   "conf_moves_rate": [
+    0.016666666666666666,
+    0.0,
+    0.05
+   ],
+   "stuck_and_confident": 40,
+   "share_pred_yes": 0.20833333333333334,
+   "by_type": {
+    "amount_threshold": {
+     "n": 10,
+     "pair_acc": 0.1,
+     "flip_rate": 0.2,
+     "mean_dP": 0.022883865790350517
+    },
+    "checkbox": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.1,
+     "mean_dP": -0.023669144867223525
+    },
+    "confidential": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": 0.01828083214459638
+    },
+    "due_date": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": -0.012541342756848654
+    },
+    "paid_stamp": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": 0.00021809204388333346
+    },
+    "signature": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": 0.01527212256585129
+    }
+   },
+   "by_size": {
+    "18": {
+     "n": 17,
+     "pair_acc": 0.058823529411764705,
+     "flip_rate": 0.058823529411764705,
+     "mean_dP": 0.0318578722183357
+    },
+    "22": {
+     "n": 16,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0625,
+     "mean_dP": -0.016075456581754494
+    },
+    "26": {
+     "n": 27,
+     "pair_acc": 0.0,
+     "flip_rate": 0.037037037037037035,
+     "mean_dP": -0.002960454562871907
+    }
+   }
+  },
+  "qwen3-vl-2b": {
+   "n_pairs": 58,
+   "errors_logged": 2,
+   "item_acc": [
+    0.6810344827586207,
+    0.6206896551724138,
+    0.7413793103448276
+   ],
+   "pair_acc": [
+    0.3620689655172414,
+    0.2413793103448276,
+    0.4827586206896552
+   ],
+   "flip_rate": [
+    0.3620689655172414,
+    0.2413793103448276,
+    0.4827586206896552
+   ],
+   "mean_dP": [
+    0.3305565156563954,
+    0.2303071045257006,
+    0.43519038138399907
+   ],
+   "conf_moves_rate": [
+    0.4482758620689655,
+    0.3103448275862069,
+    0.5689655172413793
+   ],
+   "stuck_and_confident": 31,
+   "share_pred_yes": 0.8017241379310345,
+   "by_type": {
+    "amount_threshold": {
+     "n": 10,
+     "pair_acc": 0.1,
+     "flip_rate": 0.1,
+     "mean_dP": 0.11131650421477857
+    },
+    "checkbox": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": 0.003814837908405111
+    },
+    "confidential": {
+     "n": 9,
+     "pair_acc": 0.7777777777777778,
+     "flip_rate": 0.7777777777777778,
+     "mean_dP": 0.6844802001364381
+    },
+    "due_date": {
+     "n": 10,
+     "pair_acc": 0.0,
+     "flip_rate": 0.0,
+     "mean_dP": 0.009456907985424734
+    },
+    "paid_stamp": {
+     "n": 9,
+     "pair_acc": 1.0,
+     "flip_rate": 1.0,
+     "mean_dP": 0.974751427343253
+    },
+    "signature": {
+     "n": 10,
+     "pair_acc": 0.4,
+     "flip_rate": 0.4,
+     "mean_dP": 0.29933107596676284
+    }
+   },
+   "by_size": {
+    "18": {
+     "n": 17,
+     "pair_acc": 0.47058823529411764,
+     "flip_rate": 0.47058823529411764,
+     "mean_dP": 0.3718160309777075
+    },
+    "22": {
+     "n": 15,
+     "pair_acc": 0.26666666666666666,
+     "flip_rate": 0.26666666666666666,
+     "mean_dP": 0.2693241001618412
+    },
+    "26": {
+     "n": 26,
+     "pair_acc": 0.34615384615384615,
+     "flip_rate": 0.34615384615384615,
+     "mean_dP": 0.33890553380854954
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "H1 d1 pair accuracy >= 60%": {
+   "n": 60,
+   "ci": [
+    0.45,
+    0.3333333333333333,
+    0.5833333333333334
+   ],
+   "verdict": "FAIL"
+  },
+  "H2 d1 mean dP >= 0.30": {
+   "n": 60,
+   "ci": [
+    0.4217177156940879,
+    0.31746770462026647,
+    0.527314593660624
+   ],
+   "verdict": "PASS"
+  },
+  "H3 pair-acc d1 - qwen > 0": {
+   "n": 58,
+   "ci": [
+    0.06896551724137931,
+    -0.05172413793103448,
+    0.1896551724137931
+   ],
+   "verdict": "INCONCLUSIVE"
+  },
+  "H4 d1-omni flip rate >= 50%": {
+   "n": 60,
+   "ci": [
+    0.05,
+    0.0,
+    0.11666666666666667
+   ],
+   "verdict": "FAIL"
+  }
+ },
+ "controls": {
+  "d1": {
+   "background_only_share_yes": 0.2833333333333333,
+   "n_bg": 60,
+   "blank": {
+    "paid_stamp": 0.068,
+    "checkbox": 0.703,
+    "amount_threshold": 0.549,
+    "due_date": 0.338,
+    "signature": 0.028,
+    "confidential": 0.202
+   },
+   "label_only": {
+    "paid_stamp": 0.088,
+    "checkbox": 0.709,
+    "amount_threshold": 0.657,
+    "due_date": 0.419,
+    "signature": 0.031,
+    "confidential": 0.245
+   }
+  },
+  "d1-omni": {
+   "background_only_share_yes": 0.25,
+   "n_bg": 60,
+   "blank": {
+    "paid_stamp": 0.067,
+    "checkbox": 0.687,
+    "amount_threshold": 0.121,
+    "due_date": 0.095,
+    "signature": 0.096,
+    "confidential": 0.144
+   },
+   "label_only": {
+    "paid_stamp": 0.031,
+    "checkbox": 0.502,
+    "amount_threshold": 0.395,
+    "due_date": 0.22,
+    "signature": 0.281,
+    "confidential": 0.218
+   }
+  },
+  "qwen3-vl-2b": {
+   "background_only_share_yes": 0.3620689655172414,
+   "n_bg": 58,
+   "blank": {
+    "paid_stamp": 0.162,
+    "checkbox": 0.98,
+    "amount_threshold": 0.363,
+    "due_date": 0.501,
+    "signature": 0.07,
+    "confidential": 0.17
+   },
+   "label_only": {
+    "paid_stamp": 0.461,
+    "checkbox": 0.998,
+    "amount_threshold": 0.726,
+    "due_date": 0.862,
+    "signature": 0.653,
+    "confidential": 0.932
+   }
+  }
+ }
+}
