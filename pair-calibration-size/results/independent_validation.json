@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checked_splits": 6132,
+  "raw_images": 120,
+  "distinct_pairs": 60,
+  "original_equals_half_cutoff": true,
+  "checks": [
+    "input hashes",
+    "raw-score equality",
+    "unique complete subset enumeration",
+    "train/test separation",
+    "scalar optimum and tie rule",
+    "every saved held-out outcome"
+  ]
+}

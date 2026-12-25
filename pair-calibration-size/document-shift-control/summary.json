@@ -1,0 +1,104 @@
+{
+  "source": "pair-calibration-size/results/pairs.jsonl",
+  "draws": 5000,
+  "seed": 20261026,
+  "by_type": {
+    "amount_threshold": {
+      "ordered": 9,
+      "ceiling": 7,
+      "mean_edit_effect_logit": 3.709977626800536,
+      "sd_level_logit": 1.1683302657857653,
+      "R": 0.3149157173741036,
+      "R_ci95": [
+        0.1276500052975622,
+        0.7067046445584116
+      ],
+      "finite_boot_draws": 5000,
+      "var_fraction_between_pairs": 0.16989701435780494,
+      "conflict": true,
+      "shift_explanation_supported": false
+    },
+    "checkbox": {
+      "ordered": 10,
+      "ceiling": 5,
+      "mean_edit_effect_logit": 0.9275638580322262,
+      "sd_level_logit": 2.315760341012366,
+      "R": 2.496604757676867,
+      "R_ci95": [
+        0.9025448884140257,
+        5.286686733681094
+      ],
+      "finite_boot_draws": 5000,
+      "var_fraction_between_pairs": 0.928780520219675,
+      "conflict": true,
+      "shift_explanation_supported": false
+    },
+    "confidential": {
+      "ordered": 10,
+      "ceiling": 10,
+      "mean_edit_effect_logit": 6.166172885894777,
+      "sd_level_logit": 0.49768930403337497,
+      "R": 0.08071283651028462,
+      "R_ci95": [
+        0.04729695260484115,
+        0.09924460915119136
+      ],
+      "finite_boot_draws": 5000,
+      "var_fraction_between_pairs": 0.02252294255367878,
+      "conflict": false,
+      "shift_explanation_supported": false
+    },
+    "due_date": {
+      "ordered": 3,
+      "ceiling": 2,
+      "mean_edit_effect_logit": -0.09967317581176778,
+      "sd_level_logit": 0.6804183926477199,
+      "R": 6.82649456191389,
+      "R_ci95": [
+        1.7078541985988773,
+        108.09329586395104
+      ],
+      "finite_boot_draws": 5000,
+      "var_fraction_between_pairs": 0.917434613882511,
+      "conflict": true,
+      "shift_explanation_supported": true
+    },
+    "paid_stamp": {
+      "ordered": 10,
+      "ceiling": 10,
+      "mean_edit_effect_logit": 7.118860149383545,
+      "sd_level_logit": 0.24894611188001894,
+      "R": 0.03496993994208136,
+      "R_ci95": [
+        0.014900229717252259,
+        0.05005427735904903
+      ],
+      "finite_boot_draws": 5000,
+      "var_fraction_between_pairs": 0.004284671598041163,
+      "conflict": false,
+      "shift_explanation_supported": false
+    },
+    "signature": {
+      "ordered": 7,
+      "ceiling": 6,
+      "mean_edit_effect_logit": 1.519924259185791,
+      "sd_level_logit": 0.9888598848448688,
+      "R": 0.6505981326823427,
+      "R_ci95": [
+        0.2622265799092722,
+        1.7043575922304448
+      ],
+      "finite_boot_draws": 5000,
+      "var_fraction_between_pairs": 0.4573873386781895,
+      "conflict": true,
+      "shift_explanation_supported": false
+    }
+  },
+  "spearman_R_vs_gap": {
+    "rho": 0.6473388749701496,
+    "p_descriptive_only": 0.16462459468137824,
+    "n_types": 6
+  },
+  "elapsed_seconds": 0.447568299001432,
+  "peak_rss_mib": 95.66796875
+}

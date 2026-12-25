@@ -1,0 +1,178 @@
+{"arm": "d1", "pair": "p00_paid_stamp", "type": "paid_stamp", "yes_score": 0.8336601116934147, "no_score": 0.06111960624129708, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p01_checkbox", "type": "checkbox", "yes_score": 0.9447217288787442, "no_score": 0.8501277455108213, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p02_amount_threshold", "type": "amount_threshold", "yes_score": 0.9868586091265381, "no_score": 0.019420528623623423, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p03_due_date", "type": "due_date", "yes_score": 0.6791595811958069, "no_score": 0.7683587870126676, "original": 0, "ordered": 0, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p04_signature", "type": "signature", "yes_score": 0.07209389343057157, "no_score": 0.09699007612866377, "original": 0, "ordered": 0, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p05_confidential", "type": "confidential", "yes_score": 0.9825003655379111, "no_score": 0.02631014189638091, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p06_paid_stamp", "type": "paid_stamp", "yes_score": 0.9726133773920395, "no_score": 0.016170880031737465, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p07_checkbox", "type": "checkbox", "yes_score": 0.11054839867859974, "no_score": 0.05985525512405249, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p08_amount_threshold", "type": "amount_threshold", "yes_score": 0.606750154764941, "no_score": 0.48944677701268485, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p09_due_date", "type": "due_date", "yes_score": 0.8144011786899259, "no_score": 0.8488764289121128, "original": 0, "ordered": 0, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p10_signature", "type": "signature", "yes_score": 0.11521607701529915, "no_score": 0.018316197967340454, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p11_confidential", "type": "confidential", "yes_score": 0.9851024562390855, "no_score": 0.27798529077157536, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p12_paid_stamp", "type": "paid_stamp", "yes_score": 0.969835169842468, "no_score": 0.011841447906955307, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p13_checkbox", "type": "checkbox", "yes_score": 0.7847159643514428, "no_score": 0.5296397380738888, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p14_amount_threshold", "type": "amount_threshold", "yes_score": 0.9895725237760618, "no_score": 0.46823683936656035, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p15_due_date", "type": "due_date", "yes_score": 0.7249187731149193, "no_score": 0.8245637618763678, "original": 0, "ordered": 0, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p16_signature", "type": "signature", "yes_score": 0.37270005259680306, "no_score": 0.377281176426581, "original": 0, "ordered": 0, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p17_confidential", "type": "confidential", "yes_score": 0.9872807532521255, "no_score": 0.07363236437195593, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p18_paid_stamp", "type": "paid_stamp", "yes_score": 0.9600243835043049, "no_score": 0.017738334629018034, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p19_checkbox", "type": "checkbox", "yes_score": 0.8961928315413584, "no_score": 0.8647888848807236, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p20_amount_threshold", "type": "amount_threshold", "yes_score": 0.8333028706867626, "no_score": 0.7877328905460191, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p21_due_date", "type": "due_date", "yes_score": 0.5970481884116651, "no_score": 0.61916931918589, "original": 0, "ordered": 0, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p22_signature", "type": "signature", "yes_score": 0.4419387691249044, "no_score": 0.11548087370298143, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p23_confidential", "type": "confidential", "yes_score": 0.9798359696899656, "no_score": 0.1279458083637891, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p24_paid_stamp", "type": "paid_stamp", "yes_score": 0.9838846176483427, "no_score": 0.01245659091162467, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p25_checkbox", "type": "checkbox", "yes_score": 0.9610358585670442, "no_score": 0.8193970909602375, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p26_amount_threshold", "type": "amount_threshold", "yes_score": 0.9559803468367251, "no_score": 0.34488847230068365, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p27_due_date", "type": "due_date", "yes_score": 0.8722681294415908, "no_score": 0.7762888961460144, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p28_signature", "type": "signature", "yes_score": 0.16055502202243924, "no_score": 0.018231116749504693, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p29_confidential", "type": "confidential", "yes_score": 0.9825162306706126, "no_score": 0.049669809425763725, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p30_paid_stamp", "type": "paid_stamp", "yes_score": 0.9649971992966055, "no_score": 0.012895672451862721, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p31_checkbox", "type": "checkbox", "yes_score": 0.9377987638299913, "no_score": 0.8647679192064821, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p32_amount_threshold", "type": "amount_threshold", "yes_score": 0.9709623675887586, "no_score": 0.029368751294630402, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p33_due_date", "type": "due_date", "yes_score": 0.8896627873521677, "no_score": 0.9253756964184201, "original": 0, "ordered": 0, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p34_signature", "type": "signature", "yes_score": 0.06654928065819245, "no_score": 0.04686116259709465, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p35_confidential", "type": "confidential", "yes_score": 0.9712570550657827, "no_score": 0.045355842577618294, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p36_paid_stamp", "type": "paid_stamp", "yes_score": 0.9509319035669782, "no_score": 0.01604157642833116, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p37_checkbox", "type": "checkbox", "yes_score": 0.4716866438941859, "no_score": 0.05180048006238143, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p38_amount_threshold", "type": "amount_threshold", "yes_score": 0.9879366656617371, "no_score": 0.016105284535400177, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p39_due_date", "type": "due_date", "yes_score": 0.6604650063987826, "no_score": 0.6902453689501569, "original": 0, "ordered": 0, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p40_signature", "type": "signature", "yes_score": 0.49138726557350604, "no_score": 0.04474184843190241, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p41_confidential", "type": "confidential", "yes_score": 0.9809084053470957, "no_score": 0.22789830865537367, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p42_paid_stamp", "type": "paid_stamp", "yes_score": 0.9641303547248471, "no_score": 0.019322610255707574, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p43_checkbox", "type": "checkbox", "yes_score": 0.9238290115538257, "no_score": 0.8824183676239701, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p44_amount_threshold", "type": "amount_threshold", "yes_score": 0.8278074913204625, "no_score": 0.13674387557425244, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p45_due_date", "type": "due_date", "yes_score": 0.9243677516159635, "no_score": 0.9005396951210485, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p46_signature", "type": "signature", "yes_score": 0.01913416473268921, "no_score": 0.02345877907342683, "original": 0, "ordered": 0, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p47_confidential", "type": "confidential", "yes_score": 0.9847761472461143, "no_score": 0.14420980891448404, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p48_paid_stamp", "type": "paid_stamp", "yes_score": 0.9698180905679883, "no_score": 0.01877891191718348, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p49_checkbox", "type": "checkbox", "yes_score": 0.03187277192222413, "no_score": 0.031049239038693322, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p50_amount_threshold", "type": "amount_threshold", "yes_score": 0.30995755011486054, "no_score": 0.0909617116869521, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p51_due_date", "type": "due_date", "yes_score": 0.6426381594054447, "no_score": 0.7052185343413059, "original": 0, "ordered": 0, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p52_signature", "type": "signature", "yes_score": 0.2561568883904026, "no_score": 0.019514827187846064, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p53_confidential", "type": "confidential", "yes_score": 0.9824203663674431, "no_score": 0.08783501592929276, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p54_paid_stamp", "type": "paid_stamp", "yes_score": 0.8893014763556606, "no_score": 0.01580497529862029, "original": 1, "ordered": 1, "tie": 0, "split": "calibration", "global": 1, "per_type": 1}
+{"arm": "d1", "pair": "p55_checkbox", "type": "checkbox", "yes_score": 0.9508648003349467, "no_score": 0.941875245037236, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p56_amount_threshold", "type": "amount_threshold", "yes_score": 0.1508774608744011, "no_score": 0.27418850211272067, "original": 0, "ordered": 0, "tie": 0, "split": "evaluation", "global": 0, "per_type": 0}
+{"arm": "d1", "pair": "p57_due_date", "type": "due_date", "yes_score": 0.8924451337466406, "no_score": 0.8665017353793176, "original": 0, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 0}
+{"arm": "d1", "pair": "p58_signature", "type": "signature", "yes_score": 0.48319591390602884, "no_score": 0.02956178387179211, "original": 0, "ordered": 1, "tie": 0, "split": "calibration", "global": 0, "per_type": 1}
+{"arm": "d1", "pair": "p59_confidential", "type": "confidential", "yes_score": 0.983610010181467, "no_score": 0.25451367264131586, "original": 1, "ordered": 1, "tie": 0, "split": "evaluation", "global": 1, "per_type": 1}
+{"arm": "d1-omni", "pair": "p00_paid_stamp", "type": "paid_stamp", "yes_score": 0.021219867144549688, "no_score": 0.014145184588153933, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p01_checkbox", "type": "checkbox", "yes_score": 0.48780188652852297, "no_score": 0.5976015515902643, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p02_amount_threshold", "type": "amount_threshold", "yes_score": 0.13477978199179802, "no_score": 0.10527265827842157, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p03_due_date", "type": "due_date", "yes_score": 0.16615168706857808, "no_score": 0.18807857723418028, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p04_signature", "type": "signature", "yes_score": 0.28474673891694413, "no_score": 0.2321184888551066, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p05_confidential", "type": "confidential", "yes_score": 0.10003701700278417, "no_score": 0.04010038809495197, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p06_paid_stamp", "type": "paid_stamp", "yes_score": 0.004130598971695036, "no_score": 0.006737078413464901, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p07_checkbox", "type": "checkbox", "yes_score": 0.029735604568909453, "no_score": 0.11145066545204443, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p08_amount_threshold", "type": "amount_threshold", "yes_score": 0.621877144081958, "no_score": 0.6183877986276519, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p09_due_date", "type": "due_date", "yes_score": 0.3265704962952365, "no_score": 0.3746032823557852, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p10_signature", "type": "signature", "yes_score": 0.2954087199188875, "no_score": 0.29795163946019754, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p11_confidential", "type": "confidential", "yes_score": 0.1631759674757685, "no_score": 0.14637935904829513, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p12_paid_stamp", "type": "paid_stamp", "yes_score": 0.007227835474671759, "no_score": 0.004285389049503179, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p13_checkbox", "type": "checkbox", "yes_score": 0.6293318823219912, "no_score": 0.673361205340915, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p14_amount_threshold", "type": "amount_threshold", "yes_score": 0.45327675195343115, "no_score": 0.5383567607624146, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p15_due_date", "type": "due_date", "yes_score": 0.13663243495959257, "no_score": 0.14775904386899746, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p16_signature", "type": "signature", "yes_score": 0.122217672422346, "no_score": 0.10313839135268443, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p17_confidential", "type": "confidential", "yes_score": 0.07418743848977813, "no_score": 0.056728706053921336, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p18_paid_stamp", "type": "paid_stamp", "yes_score": 0.00662470165271694, "no_score": 0.008057267789746083, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p19_checkbox", "type": "checkbox", "yes_score": 0.913398602556105, "no_score": 0.9222269059081766, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p20_amount_threshold", "type": "amount_threshold", "yes_score": 0.44011222756332036, "no_score": 0.4111072292169763, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p21_due_date", "type": "due_date", "yes_score": 0.08669441893288242, "no_score": 0.0967516635431618, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p22_signature", "type": "signature", "yes_score": 0.16348469435848142, "no_score": 0.1643854952250924, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p23_confidential", "type": "confidential", "yes_score": 0.010649114673796378, "no_score": 0.016754914898027704, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p24_paid_stamp", "type": "paid_stamp", "yes_score": 0.005374209248696119, "no_score": 0.00046111265269417774, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p25_checkbox", "type": "checkbox", "yes_score": 0.9079620394926559, "no_score": 0.9161652275849249, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p26_amount_threshold", "type": "amount_threshold", "yes_score": 0.7094345006390056, "no_score": 0.6645447090795392, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p27_due_date", "type": "due_date", "yes_score": 0.01854332727204168, "no_score": 0.028999992281775633, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p28_signature", "type": "signature", "yes_score": 0.5771778987180889, "no_score": 0.631932823028397, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p29_confidential", "type": "confidential", "yes_score": 0.11056579465057668, "no_score": 0.08798087907777911, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p30_paid_stamp", "type": "paid_stamp", "yes_score": 0.006238927866660621, "no_score": 0.010146077547353562, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p31_checkbox", "type": "checkbox", "yes_score": 0.9703032097665732, "no_score": 0.9814211629941864, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p32_amount_threshold", "type": "amount_threshold", "yes_score": 0.3778131181596022, "no_score": 0.3777620588871976, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p33_due_date", "type": "due_date", "yes_score": 0.16395439692608166, "no_score": 0.13284233204319884, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p34_signature", "type": "signature", "yes_score": 0.38881840537824464, "no_score": 0.4069566628040816, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p35_confidential", "type": "confidential", "yes_score": 0.04975877460629158, "no_score": 0.034402585844435826, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p36_paid_stamp", "type": "paid_stamp", "yes_score": 0.0018486457042437717, "no_score": 0.0027781205657440035, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p37_checkbox", "type": "checkbox", "yes_score": 0.8647222180568985, "no_score": 0.8123026283003872, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p38_amount_threshold", "type": "amount_threshold", "yes_score": 0.5138131166231272, "no_score": 0.5192855091154498, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p39_due_date", "type": "due_date", "yes_score": 0.13853913972376025, "no_score": 0.18766729765886617, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p40_signature", "type": "signature", "yes_score": 0.25281827550317554, "no_score": 0.28816556274248567, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p41_confidential", "type": "confidential", "yes_score": 0.04780267734492386, "no_score": 0.012609866260207983, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p42_paid_stamp", "type": "paid_stamp", "yes_score": 0.005197225552864682, "no_score": 0.006566032000059513, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p43_checkbox", "type": "checkbox", "yes_score": 0.36533466552318916, "no_score": 0.48054973790488503, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p44_amount_threshold", "type": "amount_threshold", "yes_score": 0.6360349649121386, "no_score": 0.38217924950041576, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p45_due_date", "type": "due_date", "yes_score": 0.12420494891492592, "no_score": 0.13330312997456728, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p46_signature", "type": "signature", "yes_score": 0.1664027233490021, "no_score": 0.1489885463432134, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p47_confidential", "type": "confidential", "yes_score": 0.019779685742425862, "no_score": 0.013381723761075482, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p48_paid_stamp", "type": "paid_stamp", "yes_score": 0.011435240269124871, "no_score": 0.01211314285208128, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p49_checkbox", "type": "checkbox", "yes_score": 0.6822361930055302, "no_score": 0.6147788973274887, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p50_amount_threshold", "type": "amount_threshold", "yes_score": 0.4398415128089322, "no_score": 0.47698030433334876, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p51_due_date", "type": "due_date", "yes_score": 0.05396966524299314, "no_score": 0.05473644963022023, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p52_signature", "type": "signature", "yes_score": 0.3799489178992081, "no_score": 0.20334657259130604, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p53_confidential", "type": "confidential", "yes_score": 0.038104287722073, "no_score": 0.023238453601606302, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p54_paid_stamp", "type": "paid_stamp", "yes_score": 0.005851428246427435, "no_score": 0.007678354234016957, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p55_checkbox", "type": "checkbox", "yes_score": 0.7200243468902123, "no_score": 0.6976841149795506, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p56_amount_threshold", "type": "amount_threshold", "yes_score": 0.0319975406876276, "no_score": 0.03626572371602038, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p57_due_date", "type": "due_date", "yes_score": 0.13137565031869786, "no_score": 0.1273078246325237, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "d1-omni", "pair": "p58_signature", "type": "signature", "yes_score": 0.10664517324594763, "no_score": 0.10796381164924831, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "d1-omni", "pair": "p59_confidential", "type": "confidential", "yes_score": 0.018514644877554273, "no_score": 0.01819020449970777, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p00_paid_stamp", "type": "paid_stamp", "yes_score": 0.9998631150079671, "no_score": 0.021720164486364428, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p01_checkbox", "type": "checkbox", "yes_score": 0.9940725481300781, "no_score": 0.9938108175538989, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p02_amount_threshold", "type": "amount_threshold", "yes_score": 0.9958397615734408, "no_score": 0.9758201193579639, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p03_due_date", "type": "due_date", "yes_score": 0.9419543998185047, "no_score": 0.9376343098017751, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p04_signature", "type": "signature", "yes_score": 0.961980589105755, "no_score": 0.9208659359808087, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p05_confidential", "type": "confidential", "yes_score": 0.9997665422801799, "no_score": 0.18975886176069345, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p06_paid_stamp", "type": "paid_stamp", "yes_score": 0.9999657164111156, "no_score": 0.006611674331892596, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p07_checkbox", "type": "checkbox", "yes_score": 0.9934562044092087, "no_score": 0.9733975475394188, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p08_amount_threshold", "type": "amount_threshold", "yes_score": 0.9921810719690873, "no_score": 0.8690645156006752, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p09_due_date", "type": "due_date", "yes_score": 0.9471277620033949, "no_score": 0.9552192658260842, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p10_signature", "type": "signature", "yes_score": 0.8602305122747335, "no_score": 0.2986383922168681, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p11_confidential", "type": "confidential", "yes_score": 0.999599867289402, "no_score": 0.7217584485983539, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p12_paid_stamp", "type": "paid_stamp", "yes_score": 0.9997905908206342, "no_score": 0.01587353555816079, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p13_checkbox", "type": "checkbox", "yes_score": 0.9991313179297737, "no_score": 0.9977144464795293, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p14_amount_threshold", "type": "amount_threshold", "yes_score": 0.9985582661880159, "no_score": 0.9835359209986695, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p15_due_date", "type": "due_date", "yes_score": 0.9832517749670104, "no_score": 0.9849343291197692, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p16_signature", "type": "signature", "yes_score": 0.9687249844857592, "no_score": 0.9821427472239945, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p17_confidential", "type": "confidential", "yes_score": 0.9993619295234243, "no_score": 0.052285488954793534, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p18_paid_stamp", "type": "paid_stamp", "yes_score": 0.9999501609328972, "no_score": 0.01248089180664903, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p19_checkbox", "type": "checkbox", "yes_score": 0.9959779517608176, "no_score": 0.9956314561821414, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p20_amount_threshold", "type": "amount_threshold", "yes_score": 0.9961537697469911, "no_score": 0.9525262543876855, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p21_due_date", "type": "due_date", "yes_score": 0.9871784792880736, "no_score": 0.9868808837286767, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p22_signature", "type": "signature", "yes_score": 0.7886647690700815, "no_score": 0.7789938153290438, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p24_paid_stamp", "type": "paid_stamp", "yes_score": 0.9998853583509231, "no_score": 0.007044256601663729, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p25_checkbox", "type": "checkbox", "yes_score": 0.9989986859963491, "no_score": 0.9948875044530224, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p26_amount_threshold", "type": "amount_threshold", "yes_score": 0.8898170922380539, "no_score": 0.8720979108258746, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p27_due_date", "type": "due_date", "yes_score": 0.9777704373292265, "no_score": 0.9636720890240182, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p28_signature", "type": "signature", "yes_score": 0.4183628160552611, "no_score": 0.1072697779334502, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p29_confidential", "type": "confidential", "yes_score": 0.9998011232868226, "no_score": 0.052878187554509216, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p30_paid_stamp", "type": "paid_stamp", "yes_score": 0.9999411803119579, "no_score": 0.01606977850180666, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p31_checkbox", "type": "checkbox", "yes_score": 0.9996132585749278, "no_score": 0.9969512434484409, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p32_amount_threshold", "type": "amount_threshold", "yes_score": 0.9914223364821915, "no_score": 0.9171548468157599, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p33_due_date", "type": "due_date", "yes_score": 0.9854014112617122, "no_score": 0.9674860704540587, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p34_signature", "type": "signature", "yes_score": 0.8829670888886254, "no_score": 0.6000513409717432, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p35_confidential", "type": "confidential", "yes_score": 0.9995208090615769, "no_score": 0.027881056604576186, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p36_paid_stamp", "type": "paid_stamp", "yes_score": 0.9999376062109189, "no_score": 0.016389895426616258, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p37_checkbox", "type": "checkbox", "yes_score": 0.9977085202181624, "no_score": 0.9933777810266553, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p38_amount_threshold", "type": "amount_threshold", "yes_score": 0.9779991981148934, "no_score": 0.9836352389119014, "original": 0, "ordered": 0, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p39_due_date", "type": "due_date", "yes_score": 0.9780665354419329, "no_score": 0.953678197932359, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p40_signature", "type": "signature", "yes_score": 0.6105079225256167, "no_score": 0.22241560641147065, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p41_confidential", "type": "confidential", "yes_score": 0.999626370301761, "no_score": 0.07783634369799262, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p42_paid_stamp", "type": "paid_stamp", "yes_score": 0.9998464772522792, "no_score": 0.09203441483985944, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p43_checkbox", "type": "checkbox", "yes_score": 0.9988509401987201, "no_score": 0.9986293099509039, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p44_amount_threshold", "type": "amount_threshold", "yes_score": 0.9940523185361072, "no_score": 0.9887872098784016, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p45_due_date", "type": "due_date", "yes_score": 0.934936785396164, "no_score": 0.9059892924501343, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p46_signature", "type": "signature", "yes_score": 0.7367421272280714, "no_score": 0.5338170478704933, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p47_confidential", "type": "confidential", "yes_score": 0.9995398965098722, "no_score": 0.8396155387674208, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p48_paid_stamp", "type": "paid_stamp", "yes_score": 0.9998438729393654, "no_score": 0.03803662059576837, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p49_checkbox", "type": "checkbox", "yes_score": 0.9985477714654837, "no_score": 0.9981404240472656, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p50_amount_threshold", "type": "amount_threshold", "yes_score": 0.9522842598911807, "no_score": 0.38105544088435206, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p51_due_date", "type": "due_date", "yes_score": 0.9635445528473423, "no_score": 0.9542628932626067, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p52_signature", "type": "signature", "yes_score": 0.5236281039146289, "no_score": 0.0615339993606679, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p53_confidential", "type": "confidential", "yes_score": 0.9993030966480332, "no_score": 0.40069543040183825, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p55_checkbox", "type": "checkbox", "yes_score": 0.9982843495447288, "no_score": 0.9939526384629223, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p56_amount_threshold", "type": "amount_threshold", "yes_score": 0.9700658057270646, "no_score": 0.7215313806579571, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p57_due_date", "type": "due_date", "yes_score": 0.9766876891912244, "no_score": 0.9715934160908566, "original": 0, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p58_signature", "type": "signature", "yes_score": 0.8823244015036602, "no_score": 0.1350938920860241, "original": 1, "ordered": 1, "tie": 0}
+{"arm": "qwen3-vl-2b", "pair": "p59_confidential", "type": "confidential", "yes_score": 0.9993111819931082, "no_score": 0.47279965932606016, "original": 1, "ordered": 1, "tie": 0}

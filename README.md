@@ -60,3 +60,13 @@ Code is under the [MIT licence](LICENSE). The dataset is RVL-CDIP (the `chainyo/
 ## Caveats
 
 This is a small, single-seed sample of constructed overlays on scans, not a representative test of naturally occurring document changes. The original exclusion list, inference helper, full inference settings and hardware details are unavailable. The two Qwen errors in `results/raw/qwen3-vl-2b.jsonl` leave 58 complete pairs; the scoring excludes incomplete pairs, so model comparisons use the intersection. The claimed pixel-difference restriction is not independently checked by the generator, and the underlying images are unavailable here for verification. The original image generation and inference stages remain unfinished as a reproducible public workflow. These gaps and unverified model and dataset licences need resolution before publication.
+
+## Follow-up analyses
+
+Saved-score CPU follow-ups of the contrast-pair results, with no new images or inference:
+
+- [`pair-threshold-followup/`](pair-threshold-followup/): whether a different threshold or within-pair ordering rescues decisions.
+- [`pair-split-stability/`](pair-split-stability/): whether the threshold gain depends on which calibration documents are used.
+- [`pair-calibration-size/`](pair-calibration-size/): calibration size from one to nine pairs, an optimistic threshold ceiling, and a document-shift control.
+
+Frozen rules are in [`PLAN.md`](PLAN.md); limits are in [`issues-found/`](issues-found/); the number audit is in [`verification/`](verification/).

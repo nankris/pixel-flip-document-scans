@@ -1,0 +1,51 @@
+{
+  "input_sha256": {
+    "data/pairs/manifest.jsonl": "cd6428270fbd5e9e27d640c56d2b42a4a71f29408a2f41d0008ac436b8d55422",
+    "results/raw/d1.jsonl": "de2eed26fcb7e3397545764c49a0539d5fd8a02d4524f6794fbd48ef3cbecc16"
+  },
+  "distinct_pairs": 60,
+  "by_type": {
+    "amount_threshold": {
+      "counts": {
+        "original": 7,
+        "ordered": 9,
+        "oracle": 7
+      },
+      "oracle_threshold": 0.5,
+      "curve": {
+        "1": {
+          "mean": 0.6555555555555556,
+          "split_range_95": [
+            0.4944444444444444,
+            0.7527777777777778
+          ],
+          "splits": 10
+        },
+        "9": {
+          "mean": 0.6,
+          "split_range_95": [
+            0.0,
+            1.0
+          ],
+          "splits": 10
+        }
+      }
+    }
+  },
+  "curve": {
+    "1": 0.6555555555555556,
+    "9": 0.6
+  },
+  "pilot": true,
+  "totals": {
+    "original": 7,
+    "ordered": 9,
+    "oracle": 7
+  },
+  "nondecreasing": false,
+  "gain_first_to_last": -0.05555555555555558,
+  "rule_supported": false,
+  "elapsed_seconds": 0.011753648002923,
+  "peak_rss_mib": 130.53515625,
+  "fits": 20
+}

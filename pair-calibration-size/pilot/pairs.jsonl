@@ -1,0 +1,10 @@
+{"pair": "p02_amount_threshold", "type": "amount_threshold", "yes_score": 0.9868586091265381, "no_score": 0.019420528623623423, "original": 1, "ordered": 1, "oracle": 1}
+{"pair": "p08_amount_threshold", "type": "amount_threshold", "yes_score": 0.606750154764941, "no_score": 0.48944677701268485, "original": 1, "ordered": 1, "oracle": 1}
+{"pair": "p14_amount_threshold", "type": "amount_threshold", "yes_score": 0.9895725237760618, "no_score": 0.46823683936656035, "original": 1, "ordered": 1, "oracle": 1}
+{"pair": "p20_amount_threshold", "type": "amount_threshold", "yes_score": 0.8333028706867626, "no_score": 0.7877328905460191, "original": 0, "ordered": 1, "oracle": 0}
+{"pair": "p26_amount_threshold", "type": "amount_threshold", "yes_score": 0.9559803468367251, "no_score": 0.34488847230068365, "original": 1, "ordered": 1, "oracle": 1}
+{"pair": "p32_amount_threshold", "type": "amount_threshold", "yes_score": 0.9709623675887586, "no_score": 0.029368751294630402, "original": 1, "ordered": 1, "oracle": 1}
+{"pair": "p38_amount_threshold", "type": "amount_threshold", "yes_score": 0.9879366656617371, "no_score": 0.016105284535400177, "original": 1, "ordered": 1, "oracle": 1}
+{"pair": "p44_amount_threshold", "type": "amount_threshold", "yes_score": 0.8278074913204625, "no_score": 0.13674387557425244, "original": 1, "ordered": 1, "oracle": 1}
+{"pair": "p50_amount_threshold", "type": "amount_threshold", "yes_score": 0.30995755011486054, "no_score": 0.0909617116869521, "original": 0, "ordered": 1, "oracle": 0}
+{"pair": "p56_amount_threshold", "type": "amount_threshold", "yes_score": 0.1508774608744011, "no_score": 0.27418850211272067, "original": 0, "ordered": 0, "oracle": 0}

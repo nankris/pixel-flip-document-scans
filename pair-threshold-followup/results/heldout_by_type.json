@@ -1,0 +1,32 @@
+{
+  "amount_threshold": {
+    "original": 2,
+    "global": 1,
+    "per_type": 2
+  },
+  "checkbox": {
+    "original": 0,
+    "global": 2,
+    "per_type": 2
+  },
+  "confidential": {
+    "original": 5,
+    "global": 5,
+    "per_type": 5
+  },
+  "due_date": {
+    "original": 0,
+    "global": 1,
+    "per_type": 0
+  },
+  "paid_stamp": {
+    "original": 5,
+    "global": 4,
+    "per_type": 5
+  },
+  "signature": {
+    "original": 0,
+    "global": 0,
+    "per_type": 2
+  }
+}

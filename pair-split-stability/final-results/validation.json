@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checked_splits": {
+    "exhaustive": 1512,
+    "repeated": 1000
+  },
+  "source": "original d1 raw predictions",
+  "checks": [
+    "disjoint membership",
+    "exact fitting objective and tie rule",
+    "all held-out decisions",
+    "original baseline counts",
+    "unique splits"
+  ]
+}

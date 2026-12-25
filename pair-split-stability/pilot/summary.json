@@ -1,0 +1,89 @@
+{
+  "seed": 20261025,
+  "distinct_pairs": 60,
+  "input_sha256": "bb8df3e7db6d35b7665d1a4422d28b246103cdbe8ff08647b66a59e8202844f3",
+  "range_definition": "central 95% variation across calibration splits, NOT a confidence interval",
+  "by_type": {
+    "amount_threshold": {
+      "splits": 252,
+      "accuracy": {
+        "mean": 0.6166666666666666,
+        "split_range_95": [
+          0.2,
+          0.8
+        ],
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      "gain": {
+        "mean": -0.08333333333333333,
+        "split_range_95": [
+          -0.6000000000000001,
+          0.0
+        ],
+        "minimum": -0.6000000000000001,
+        "maximum": 0.0
+      },
+      "positive_gain_fraction": 0.0
+    }
+  },
+  "repeated": {
+    "original": {
+      "accuracy": {
+        "mean": 0.44666666666666677,
+        "split_range_95": [
+          0.4,
+          0.4925
+        ],
+        "minimum": 0.4,
+        "maximum": 0.5
+      }
+    },
+    "global": {
+      "accuracy": {
+        "mean": 0.43666666666666665,
+        "split_range_95": [
+          0.37416666666666665,
+          0.4666666666666667
+        ],
+        "minimum": 0.36666666666666664,
+        "maximum": 0.4666666666666667
+      },
+      "gain": {
+        "mean": -0.01,
+        "split_range_95": [
+          -0.03333333333333333,
+          0.025833333333333344
+        ],
+        "minimum": -0.03333333333333333,
+        "maximum": 0.03333333333333333
+      },
+      "positive_gain_fraction": 0.1,
+      "split_stable": false
+    },
+    "per_type": {
+      "accuracy": {
+        "mean": 0.5433333333333333,
+        "split_range_95": [
+          0.4741666666666667,
+          0.6258333333333334
+        ],
+        "minimum": 0.4666666666666667,
+        "maximum": 0.6333333333333333
+      },
+      "gain": {
+        "mean": 0.09666666666666666,
+        "split_range_95": [
+          0.04083333333333333,
+          0.13333333333333333
+        ],
+        "minimum": 0.03333333333333333,
+        "maximum": 0.13333333333333333
+      },
+      "positive_gain_fraction": 1.0,
+      "split_stable": true
+    }
+  },
+  "elapsed_seconds": 0.05229461499948229,
+  "peak_rss_mib": 99.85546875
+}
